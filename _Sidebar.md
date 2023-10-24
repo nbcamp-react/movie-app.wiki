@@ -10,12 +10,12 @@
   <li>필수요구사항</li>
   <li>선택요구사항</li>
 </ul>
-<h2>개발 문서</h2>
+<h2><a href="https://github.com/nbcamp-react/movie-app/wiki/%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C">개발 문서</a></h2>
 <ul>
-  <li><a href="">컨벤션</a></li>
+  <li>컨벤션</li>
 </ul>
 
-<h2>회의록</h2>
+<h2><a href="https://github.com/nbcamp-react/movie-app/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록</a></h2>
 <ul>
-  <li><a href="">sample</a></li>
+  <li>2023. 10. 24</li>
 </ul>

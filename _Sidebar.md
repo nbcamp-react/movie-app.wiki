@@ -20,6 +20,7 @@
 <h2><a href="https://github.com/nbcamp-react/movie-app/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록</a></h2>
 <ul>
   <li><a href="https://github.com/nbcamp-react/movie-app/wiki/23.-10.-25-%ED%9A%8C%EC%9D%98%EB%A1%9D">2023. 10. 25</a></li>
+  <li><a href="https://github.com/nbcamp-react/movie-app/wiki/23.-10.-26-%ED%9A%8C%EC%9D%98%EB%A1%9D">2023. 10. 26</a></li>
 </ul>
 
 <h2><a href="https://github.com/nbcamp-react/movie-app/wiki/%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C">참고자료</a></h2>

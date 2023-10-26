@@ -14,7 +14,7 @@
 <ul>
   <li><a href="https://github.com/nbcamp-react/movie-app/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98">코딩 컨벤션</a></li>
   <li><a href="https://github.com/nbcamp-react/movie-app/wiki/%EA%B9%83-%EC%A0%84%EB%9E%B5">깃 전략</a></li>
-  <li>역할 분담</li>
+  <li><a href="https://github.com/nbcamp-react/movie-app/wiki/23.-10.-25-%ED%9A%8C%EC%9D%98%EB%A1%9D">역할 분담</a></li>
 </ul>
 
 <h2><a href="https://github.com/nbcamp-react/movie-app/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록</a></h2>
